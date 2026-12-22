@@ -1,6 +1,18 @@
 # Data and attribution
 
-The original solo capstone used a Kaggle download named `instagram_users_lifestyle.csv`. The uploader, exact release URL, license and how the engagement score was generated remain unverified. No row-level data is distributed here. Do not infer that these records were collected directly from Instagram.
+The original solo capstone used [Social Media User Analysis](https://www.kaggle.com/datasets/rockyt07/social-media-user-analysis) by **rockyt07** on Kaggle. The project author identified this dataset as the source of the archived download.
+
+## Identifying the input
+
+The archive contains two similarly named files. The full analysis uses `instagram_users_lifestyle.csv` (1,547,896 rows, 439,385,617 bytes). The other file, `instagram_usage_lifestyle.csv`, was excluded.
+
+The SHA-256 digest of the extracted CSV used for the rerun is `4583faa16dbe1ccfc6848ab18e2690823d9f2b3de56588d2a6ffe80c3568dc04`. Compare it with your local file before trying to reproduce the reported numbers.
+
+```powershell
+Get-FileHash -Algorithm SHA256 .\data\instagram_users_lifestyle.csv
+```
+
+The Kaggle version number, license for the archived release and engagement score formula remain unverified. The current download may differ from the archived copy. This repository contains no records from the source dataset.
 
 ## Run on an authorized local copy
 

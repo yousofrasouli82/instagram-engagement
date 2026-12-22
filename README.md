@@ -4,6 +4,8 @@ How much of an engagement score can we recover from activity measured in the sam
 
 Individual undergraduate capstone · Python · seven stages
 
+**Dataset** · [Social Media User Analysis](https://www.kaggle.com/datasets/rockyt07/social-media-user-analysis) by rockyt07 on Kaggle · [File and reproduction details](DATA.md)
+
 ## Main finding
 
 A model using only activity fields matched the 12-feature model to four decimals. The three lifestyle fields alone explained only 1.33% of held-out variance.

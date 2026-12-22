@@ -14,7 +14,7 @@ A model using only activity fields matched the 12-feature model to four decimals
 
 ## Full-data run
 
-The original CSV contained 1,547,896 rows. Reading the 13 analysis columns first reduced the scope of preprocessing. Numeric downcasting reduced the measured frame size from 153.52 to 41.33 MiB. These figures exclude working arrays.
+The analysis used 1,547,896 rows from `instagram_users_lifestyle.csv`, part of [Social Media User Analysis](https://www.kaggle.com/datasets/rockyt07/social-media-user-analysis) by rockyt07 on Kaggle. See [input file and checksum](../DATA.md). Reading the 13 analysis columns first reduced the scope of preprocessing. Numeric downcasting reduced the measured frame size from 153.52 to 41.33 MiB. These figures exclude working arrays.
 
 1. Standardize five activity variables and fit five MiniBatch K-means clusters. The descriptive labels follow a greedy assignment to cluster means. They are hypotheses about groups.
 2. Inspect collinearity using 50,000 rows. Daily active minutes had a variance inflation factor of 54.87. Individual linear coefficients are sensitive to correlated inputs.
@@ -39,7 +39,7 @@ FP-Growth used 200,000 sampled rows and six upper-quartile flags. The combinatio
 
 ## Reproduction notes
 
-The archived course log reported R² of 0.3095 and 0.9937 for the linear and boosted regressors. The rerun above differs. Earlier dependency versions and exact input revision have not been verified. The release uses train-only class thresholds and requires XGBoost for feature importance. The added feature-group comparison is a retrospective diagnostic.
+The archived course log reported R² of 0.3095 and 0.9937 for the linear and boosted regressors. The rerun above differs. The earlier dependency versions and Kaggle release number remain unverified. The release uses train-only class thresholds and requires XGBoost for feature importance. The added feature-group comparison is a retrospective diagnostic.
 
 Running without a CSV produces a different experiment. On the 6,000-row synthetic demo the linear and boosted models scored R² of 0.8631 and 0.9165. See [data notes](../DATA.md).
 
